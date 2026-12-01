@@ -57,7 +57,6 @@
             </ol>
         </statement>
         <solution>
-            <!--
             <ol>
                 <li>
                     <p>
@@ -103,7 +102,6 @@
                     </p>
                 </li>
             </ol>
-            -->
         </solution>
     </exercise>
 
@@ -131,6 +129,11 @@
                 </li>
                 <li>
                     <p>
+                        Pour <m>R</m> un anneau local, l'anneau <m>R[\![X]\!]</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
                         L'anneau dit <em>des nombres duaux</em> <m>k[\varepsilon]/(\varepsilon^2)</m>.
                     </p>
                 </li>
@@ -142,7 +145,6 @@
             </ol>
         </statement>
         <solution>
-            <!--
             <ol>
                 <li>
                     <p>
@@ -199,6 +201,14 @@
                 </li>
                 <li>
                     <p>
+                        On suppose <m>R</m> local d'idéal maximal <m>\mathfrak{m}</m> et de corps résiduel <m>\kappa</m>. Le même argument montre qu'une série <m>f=\sum_{i\geq 0}a_iX^i</m> n'est pas inversible dans <m>R[\![X]\!]</m> si, et seulement si son terme constant <m>a_0\in R</m> n'est pas inversible, ce qui revient à <m>a_0\in \mathfrak{m}</m>. Ainsi les séries non inversibles sont exactement les éléments de l'idéal <m>(\mathfrak{m},X)</m>. 
+                    </p>
+                    <p>
+                        L'anneau <m>R[\![X]\!]</m> est donc local d'idéal maximal <m>(\mathfrak{m},X)</m> et de corps résiduel <m>\kappa</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
                         Notons encore <m>\varepsilon</m> la classe
                         de l'indéterminée dans
                         <m>k[\varepsilon]/(\varepsilon^2)</m>.
@@ -224,7 +234,6 @@
                     </p>
                 </li>
             </ol>
-            -->
         </solution>
     </exercise>
 
@@ -239,7 +248,6 @@
             </p>
             </statement>
             <solution>
-                <!--
                 <p>
                         Puisque <m>\mathfrak{p}</m> est un idéal premier,
                         on a <m>1\notin\mathfrak{p}</m> et le produit de deux
@@ -278,7 +286,6 @@
                         dans <m>S^{-1}\mathfrak{p}</m>.
                         Ce dernier est donc l'unique idéal maximal.
                 </p>
-                -->
             </solution>
     </exercise>
 
