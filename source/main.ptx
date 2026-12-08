@@ -4,7 +4,7 @@
   <!-- we first include a file which contains the docinfo element: -->
   <xi:include href="./docinfo.ptx" />
 
-  <book xml:id="my-great-book">
+  <book xml:id="exercise-ac">
     <title>Algèbre commutative et introduction à la géométrie algébrique</title>
     <subtitle>Travaux dirigés - UM4MA303</subtitle>
 
@@ -16,6 +16,9 @@
 
     <!-- Include chapters -->
     <xi:include href="./ch-def-de-base.ptx" />
+
+    <!-- Include chapters -->
+    <xi:include href="./ch-geo-alg-aff.ptx" />
 
     <!-- Include backmatter -->
     <xi:include href="./backmatter.ptx" />

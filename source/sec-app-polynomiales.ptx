@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+
+<section xml:id="sec-app-polynomiales">
+    <title>Applications polynomiales</title>
+
+    <exercise>
+        <title>Le cas des corps finis</title>
+        <statement>
+            <p>On suppose que <m>k=\mathbb{F}_q</m> est un corps fini à <m>q</m> éléments.</p>
+            <ol>
+                <li>
+                    <p>
+                        Montrer que toute application <m>k^n\to k</m> est polynomiale.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Montrer que l'on a un isomorphisme de <m>k</m>-algèbres
+                        <md>
+                            k[X_1,\ldots,X_n]/(X_1^q-X_1,\ldots,X_n^q-X_n) \cong \prod_{a\in k^n}{k}. 
+                        </md>
+                        En déduire que chaque fonction <m>k^n\to k</m> possède un unique représentant de degré strictement inférieur à <m>q</m> en chaque variable. 
+                    </p>
+                </li>
+            </ol>
+        </statement>
+        <solution>
+        <!--
+        <ol>
+            <li>
+                <p>
+                    Soit <m>a=(a_1,\ldots,a_n)\in k^n</m>. Il suffit de montrer que l'indicatrice <m>\mathbf{1}_a</m> de <m>a</m> est une fonction polynomiale. Pour cela, on utilise la propriété suivante : pour <m>x\in k</m>, on a que <m>x^{q-1}</m> vaut zéro si <m>x=0</m> et vaut <m>1</m> sinon. Ainsi, <m>x\mapsto 1-(x-c)^{q-1}</m> est l'indicatrice de <m>c\in k</m>, et on a 
+                    <md>
+                        \mathbf{1}_a(x_1,\ldots,x_n) = \prod_{i=1}^n{1-(x_i-a_i)^{q-1}}. 
+                    </md>
+                </p>
+            </li>
+            <li>
+                <p>
+                    On considère la concaténation des morphismes d'évaluation
+                    <md>
+                        k[X_1,\ldots,X_n] \longrightarrow \prod_{a\in k^n}{k}.
+                    </md>
+                    Il est clair que l'idéal <m>J=(X_1^q-X_1,\ldots,X_n^q-X_n)</m> est dans le noyau. 
+                </p>
+            </li>
+        </ol>
+        -->
+        </solution>
+    </exercise>
+    
+</section>

@@ -300,7 +300,6 @@
                 </md>
             </statement>
             <solution>
-                <!--
                 <p>
                     Pour tout idéal maximal <m>\mathfrak{m}</m> de <m>A</m>,
                     la correspondance des idéaux premiers par localisation
@@ -335,7 +334,6 @@
                     Dans ce cas, la borne supérieure est bien un maximum.
                     En dimension infinie, ce maximum n'existe pas nécessairement.
                 </p>
-                -->
             </solution>
     </exercise>
 
@@ -347,7 +345,6 @@
             </p>
         </statement>
         <solution>
-            <!--
             <p>
                 Choisissons une famille génératrice
                 <m>(m_1,\ldots,m_r)</m> de <m>M</m>
@@ -369,7 +366,6 @@
                 à la minimalité de <m>r</m>.
                 Par conséquent <m>r=0</m>, donc <m>M=(0)</m>.
             </p>
-            -->
         </solution>
     </exercise>
 
@@ -398,7 +394,6 @@
         </ol>
         </statement>
         <solution>
-            <!--
             <ol>
                 <li>
                     <p>
@@ -489,7 +484,6 @@
                     </p>
                 </li>
             </ol>
-            -->
         </solution>
     </exercise>
 
