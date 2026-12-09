@@ -138,7 +138,7 @@
         <p>
             Soit <m>A</m> un anneau; une <em>chaîne de longueur <m>n</m></em> est une suite strictement croissante d'idéaux premiers de <m>A</m> :
             <md>\mathfrak{p}_0\subsetneq \mathfrak{p}_1\subsetneq \cdots \subsetneq \mathfrak{p}_n.</md>
-            On appelle <em>dimension de Krull</em> de <m>A</m> le supremum des longueurs des chaînes de <m>A</m> (pouvant être infinie).
+            On appelle <em>dimension de Krull</em> de <m>A</m> le supremum des longueurs des chaînes de <m>A</m> (pouvant être infinie). Si <m>A=0</m>, il n'y a pas d'idéaux premiers et l'on pose <m>\dim(A)=-\infty</m>.
         </p>
         <ol>
             <li>
@@ -184,18 +184,22 @@
             </li>
             <li>
                 <p>
-                    Soit <m>n</m> la dimension de <m>A/I</m> et <m>\mathfrak{p}_0\subsetneq \mathfrak{p}_1\subsetneq \cdots \subsetneq \mathfrak{p}_n</m> une chaîne d'idéaux premiers de <m>A/I</m>. En notant <m>\pi:A\to A/I</m> la projection canonique, alors
+                    Soit <m>\pi:A\to A/I</m> la projection et soit
+                    <m>\mathfrak p_0\subsetneq\cdots\subsetneq\mathfrak p_r</m>
+                    une chaîne finie d'idéaux premiers de <m>A/I</m>. Alors
                     <md>
-                        \pi^{-1}(\mathfrak{p}_1)\subsetneq \cdots \subsetneq \pi^{-1}(\mathfrak{p}_{n})
+                        \pi^{-1}(\mathfrak p_0)\subsetneq\cdots\subsetneq\pi^{-1}(\mathfrak p_r)
                     </md>
-                    est encore une chaîne d'idéaux premiers de <m>A</m> de longueur <m>n</m>. En effet, <m>\pi^{-1}(\mathfrak{p}_i)</m> est un idéal premier de <m>A</m> et <m>\pi^{-1}(\mathfrak{p}_i)\subsetneq \pi^{-1}(\mathfrak{p}_{i+1})</m> car <m>\pi</m> est surjective. Donc <m>\mathrm{dim}(A)\geq n</m>.
+                    est une chaîne d'idéaux premiers de <m>A</m> de longueur <m>r</m>. Les inclusions restent strictes puisque <m>\pi</m> est surjective. En prenant la borne supérieure sur <m>r</m>, on obtient <m>\dim(A/I)\leq\dim(A)</m>. Si <m>A/I=0</m>, l'inégalité est immédiate par convention.
                 </p>
             </li>
             <li>
                 <p>
-                    Soit <m>n</m> la dimension de <m>A</m> et <m>\mathfrak{p}_0\subsetneq \mathfrak{p}_1\subsetneq \cdots \subsetneq \mathfrak{p}_n</m> une chaîne d'idéaux premiers de <m>A</m>. Alors
-                    <md>\mathfrak{p}_0[X]\subsetneq \mathfrak{p}_1[X]\subsetneq \cdots \subsetneq \mathfrak{p}_n[X]\subsetneq (\mathfrak{p}_n[X],X)</md>
-                    est une chaîne d'idéaux premiers de <m>A[X]</m> de longueur <m>n+1</m>. Donc <m>\mathrm{dim}(A[X])\geq \mathrm{dim}(A)+1</m>.
+                    À partir d'une chaîne finie <m>\mathfrak p_0\subsetneq\cdots\subsetneq\mathfrak p_r</m> dans <m>A</m>, on obtient dans <m>A[X]</m> la chaîne
+                    <md>
+                        \mathfrak p_0[X]\subsetneq\cdots\subsetneq\mathfrak p_r[X]\subsetneq(\mathfrak p_r[X],X).
+                    </md>
+                    En effet, <m>A[X]/\mathfrak p_i[X]\cong(A/\mathfrak p_i)[X]</m> est intègre. Les premières inclusions restent strictes en considérant les polynômes constants. La dernière est stricte car <m>X</m> est non nul modulo <m>\mathfrak p_r[X]</m>, et le quotient par le dernier idéal est <m>A/\mathfrak p_r</m>, qui est intègre. En prenant la borne supérieure sur les longueurs <m>r+1</m>, on obtient <m>\dim(A[X])\geq\dim(A)+1</m>. Si <m>A=0</m>, l'inégalité vaut avec la convention <m>-\infty+1=-\infty</m>.
                 </p>
             </li>
         </ol>

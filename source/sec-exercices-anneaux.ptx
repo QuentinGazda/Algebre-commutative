@@ -426,7 +426,10 @@
 		      <md>
 		      \mathbb{Z}[i]/(p) \cong \mathbb{Z}[X]/(p,X^2+1)\cong \mathbb{F}_p[X]/(X^2+1).
 		      </md>
-		      Ce sont en particulier des corps si et seulement si <m>p</m> est irréductible dans <m>\mathbb{Z}[i]</m> si et seulement si <m>X^2+1</m> est irréductible dans <m>\mathbb{F}_p</m> si et seulement si <m>-1</m> n'admet pas de carré dans <m>\mathbb{F}_p</m>. 
+		      Ce sont en particulier des corps si et seulement si <m>p</m> est irréductible dans <m>\mathbb{Z}[i]</m> si et seulement si <m>X^2+1</m> est irréductible dans <m>\mathbb{F}_p</m> si et seulement si <m>-1</m> n'est pas un carré dans <m>\mathbb{F}_p</m>.
+		      </p>
+		      <p>
+		        Il reste à relier la réductibilité de <m>p</m> à la somme de deux carrés. Si <m>p=\alpha\beta</m> avec <m>\alpha,\beta</m> non inversibles dans <m>\mathbb{Z}[i]</m>, leurs normes entières sont strictement supérieures à <m>1</m> et ont pour produit <m>p^2</m>. Elles valent donc toutes deux <m>p</m>. Réciproquement, si <m>p=a^2+b^2</m>, la factorisation <m>p=(a+bi)(a-bi)</m> est non triviale puisque les deux facteurs sont de norme <m>p</m>.
 		      </p>
 	      </li>
 	      <li>
@@ -469,16 +472,12 @@
         </li>
         <li>
           <p>
-            Montrer que <m>-1</m> n'admet pas de racine carré dans <m>\mathcal{A}</m>. Montrer toutefois que l'équation <m>x^3+x</m> admet une racine non nulle dans <m>\mathcal{A}</m>.
+            Montrer que <m>-1</m> n'admet pas de racine carrée dans <m>\mathcal{A}</m>. Montrer toutefois que l'équation <m>x^3+x=0</m> admet une racine non nulle dans <m>\mathcal{A}</m>.
           </p>
         </li>
         <li>
           <p>
-            On considère l'application <m>\ell:\mathbb{Z}\setminus\{0\}\to \mathcal{A}</m> qui à un entier <m>a</m> associe la suite des 
-            <md>
-              \frac{a^{p-1}-1}{p}.
-            </md>
-            Montrer que <m>\ell</m> est multiplicative et qu'elle s'étend uniquement en un morphisme de groupes <m>\ell:\mathbb{Q}^{\times}\to \mathcal{A}</m>. 
+            Pour tout entier non nul <m>a</m>, notons <m>\ell(a)\in\mathcal A</m> la classe de la suite dont la coordonnée en <m>p</m> est la réduction modulo <m>p</m> de <m>(a^{p-1}-1)/p</m> si <m>p\nmid a</m>, et <m>0</m> si <m>p\mid a</m>. Montrer que <m>\ell(ab)=\ell(a)+\ell(b)</m> et que <m>\ell</m> s'étend de manière unique en un morphisme de groupes <m>\mathbb Q^\times\to(\mathcal A,+)</m>.
           </p>
         </li>
       </ol>
@@ -493,17 +492,28 @@
 		      L'anneau n'est pas intègre; il suffit de montrer que l'idéal <m>I</m> n'est pas premier. Par exemple, numérotons les nombres premiers <m>p_1,p_2,\ldots</m> et considérons la suite <m>(x_{p_n})_{n}=(1,0,1,0,\ldots)</m> qui vaut <m>1</m> si <m>n</m> est impair, <m>0</m> sinon, et <m>(y_{p_n})_{n}=(0,1,0,1,\ldots)</m> la suite duale <m>y_{p_n}=1-x_{p_n}</m>. Alors ni <m>\underline{x}</m> ni <m>\underline{y}</m> n'appartient à <m>I</m>, c-à-d est non nulle dans <m>\mathcal{A}</m>, mais pourtant <m>\underline{x}\underline{y}</m> est la suite nulle, donc dans <m>I</m>. 
 		    </p>
 		    <p>
-		      L'anneau est néanmoins réduit; il suffit de montrer que <m>I</m> est radiciel. Si <m>(x_p)_{p}\in \prod_{p}{\mathbb{Z}/p\mathbb{Z}}</m> est telle qu'il existe <m>n\geq 1</m> tel que <m>(x_p)_p\in I</m>, alors <m>x_p^n=0</m> pour tout premier <m>p</m> assez grand, soit <m>x_p=0</m>, et donc <m>(x_p)_p\in I</m>.
+		      L'anneau est néanmoins réduit; il suffit de montrer que <m>I</m> est radiciel. Si <m>(x_p)_{p}\in \prod_{p}{\mathbb{Z}/p\mathbb{Z}}</m> est telle qu'il existe <m>n\geq 1</m> tel que <m>(x_p^n)_p\in I</m>, alors <m>x_p^n=0</m> pour tout premier <m>p</m> assez grand, soit <m>x_p=0</m>, et donc <m>(x_p)_p\in I</m>.
 		    </p>
 	    </li>
 	    <li>
 		    <p>
-		      Soit <m>n</m> un entier et <m>(n_p)_p</m> la suite de ses réductions modulo <m>p</m>. Pour <m>p</m> assez grand, e.g. <m>p\gt q</m>, <m>n_p\neq 0</m> et on peut considérer <m>m_p=n_p^{-1}</m> dans <m>\mathbb{Z}/p\mathbb{Z}</m>. Pour <m>p\leq q</m>, posons <m>m_p=0</m>. Alors la multiplication par <m>(m_p)_p</m> définit l'inverse de la multiplication par <m>n</m>. 
+		      Soit <m>n</m> un entier non nul et <m>n_p</m> sa réduction modulo <m>p</m>. Posons <m>m_p=n_p^{-1}</m> lorsque <m>p\nmid n</m> et <m>m_p=0</m> sinon. La suite <m>(n_pm_p-1)_p</m> est à support fini : la classe de <m>(m_p)_p</m> est donc l'inverse de <m>n</m> dans <m>\mathcal A</m>. La propriété universelle de la localisation de <m>\mathbb Z</m> en ses éléments non nuls donne la structure de <m>\mathbb Q</m>-algèbre.
 		    </p>
 	    </li>
       <li>
         <p>
-          Si <m>-1</m> admet une racine carrée dans <m>\mathcal{A}</m>, alors <m>-1</m> admet une racine carrée dans <m>\mathbb{Z}/p\mathbb{Z}</m> pour tout premier <m>p</m> assez grand. On aurait alors que tout premier assez grand et <m>\equiv 1 \pmod{4}</m>. 
+          Si <m>p_1,\ldots,p_r</m> étaient tous les nombres premiers congrus à <m>3</m> modulo <m>4</m>, l'entier positif <m>4p_1\cdots p_r-1</m> aurait un facteur premier congru à <m>3</m> modulo <m>4</m> : sinon le produit de ses facteurs premiers serait congru à <m>1</m>. Or aucun des <m>p_i</m> ne divise cet entier. Il y a donc une infinité de tels premiers. Une racine carrée de <m>-1</m> dans <m>\mathcal A</m> en donnerait une dans <m>\mathbb F_p</m> pour presque tout <m>p</m>, ce que l'exercice précédent exclut.
+        </p>
+        <p>
+          Si <m>q_1,\ldots,q_s</m> étaient tous les premiers congrus à <m>1</m> modulo <m>4</m>, tout premier divisant <m>(2q_1\cdots q_s)^2+1</m> serait impair et ferait de <m>-1</m> un carré. Il serait donc congru à <m>1</m> modulo <m>4</m>, mais aucun des <m>q_i</m> ne divise cet entier. Pour <m>p\equiv1\pmod4</m>, choisissons <m>x_p</m> tel que <m>x_p^2=-1</m>; ailleurs posons <m>x_p=0</m>. La classe <m>x</m> de cette suite vérifie <m>x^3+x=0</m> et <m>x\ne0</m> puisque la suite a un support infini.
+        </p>
+      </li>
+      <li>
+        <p>
+          Pour <m>p\nmid ab</m>, écrivons <m>a^{p-1}=1+pu</m> et <m>b^{p-1}=1+pv</m>. Alors <m>((ab)^{p-1}-1)/p=u+v+puv</m>. En réduisant modulo <m>p</m>, on obtient la relation voulue en dehors des premiers divisant <m>ab</m>, donc <m>\ell(ab)=\ell(a)+\ell(b)</m> dans <m>\mathcal A</m>.
+        </p>
+        <p>
+          Sur <m>\mathbb Q^\times</m>, la formule <m>\ell(a/b)=\ell(a)-\ell(b)</m> est nécessaire. Elle est bien définie, car <m>a/b=c/d</m> implique <m>ad=bc</m>, d'où <m>\ell(a)+\ell(d)=\ell(b)+\ell(c)</m>. L'identité sur les produits d'entiers donne celle sur les produits de rationnels, et la formule prolonge <m>\ell</m> puisque <m>\ell(1)=0</m>.
         </p>
       </li>
     </ol>
