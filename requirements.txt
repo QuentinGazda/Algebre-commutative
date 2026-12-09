@@ -1,2 +1,3 @@
-# This file was automatically generated with PreTeXt 2.52.0.
-pretext == 2.52.0
+# PreTeXt CLI version used for web and PDF builds.
+# 2.58.0 handles the encoding declaration in Runestone’s services XML.
+pretext==2.58.0
