@@ -360,7 +360,7 @@
         				<md>
         					s:\bigoplus_{p\in P} A \longrightarrow P
         				</md>
-        				qui à une suite presque nulle <m>(a_p)_{p\in P}</m> d'éléments de <m>A</m> indexée par <m>P</m> associe la somme finie <m>\sum_{p\in P}{a_p}</m>. Soit <m>Q</m> le noyau de <m>s</m>.
+                    qui à une suite presque nulle <m>(a_p)_{p\in P}</m> d'éléments de <m>A</m> indexée par <m>P</m> associe la somme finie <m>\sum_{p\in P} a_p p</m>. Ce morphisme est surjectif, car le vecteur de base indexé par <m>p</m> a pour image <m>p</m>. Soit <m>Q</m> le noyau de <m>s</m>.
         			</p>
         			<p>
         				Par hypothèse, il existe <m>h:P\to \bigoplus_{p\in P}A</m> tel que <m>s\circ h =\mathrm{id}_P</m>. On considère alors le morphisme
@@ -385,7 +385,7 @@
         		</li>
         		<li>
         			<p>
-        				Montrons enfin que <xref ref="note-projectif-3"/> implique <xref ref="note-projectif-1"/>. Soit <m>s:N\to M</m> une surjection de <m>A</m>-modules et <m>f:P\to M</m>. Soit <m>Q</m> tel que <m>L=P\oplus Q</m> est libre et soit <m>(e_i)_{i\in I}</m> une base de <m>L</m>. Considérons le morphisme induit <m>f':L\to M</m> composée de <m>L\to P</m> et <m>f</m>. Un morphisme de source un module libre est déterminé par l'image des éléments de sa base : soit donc <m>h':L\to M</m> le morphisme qui envoie les éléments <m>e_i</m>, <m>i\in I</m>, vers l'un de leurs antécédants par <m>s</m> dans <m>N</m>; on a alors <m>s\circ h'=f'</m>.
+                    Montrons enfin que <xref ref="note-projectif-3"/> implique <xref ref="note-projectif-1"/>. Soit <m>s:N\to M</m> une surjection de <m>A</m>-modules et <m>f:P\to M</m>. Soit <m>Q</m> tel que <m>L=P\oplus Q</m> est libre et soit <m>(e_i)_{i\in I}</m> une base de <m>L</m>. Considérons le morphisme induit <m>f':L\to M</m> composée de <m>L\to P</m> et <m>f</m>. Un morphisme de source un module libre est déterminé par l'image des éléments de sa base : soit donc <m>h':L\to N</m> le morphisme qui envoie chaque <m>e_i</m> sur un antécédent de <m>f'(e_i)</m> par <m>s</m>; on a alors <m>s\circ h'=f'</m>.
         			</p>
         			<p>
         				Enfin, soit <m>h:P\to N</m> donné par la composée de l'inclusion <m>\iota:P\to L=P\oplus Q</m> et de <m>h'</m>. Notons aussi <m>\pi:L=P\oplus Q\to P</m> la projection. Reste à vérifier que <m>s\circ h=f</m> :
@@ -454,10 +454,10 @@
                 </li>
                 <li>
                     <p> 
-                        La composition des deux morphismes proposés est l'identité sur <m>I</m>. Si <m>Q</m> désigne le noyau du morphisme <m>s:A^2\to I</m>, alors on trouve aisément que <m>A^2 = \iota(I)\oplus Q</m>.
+                        Posons <m>w=i\sqrt{5}</m>. Pour <m>a=2u+(1+w)v\in I</m>, on a <m>(1-w)a/2=(1-w)u+3v\in A</m>, donc <m>\iota(a)\in A^2</m>. Le morphisme <m>s:A^2\to I</m> proposé vérifie <m>s(\iota(a))=-2a+(1-w^2)a/2=a</m>. Si <m>Q</m> désigne le noyau du morphisme <m>s:A^2\to I</m>, alors on trouve aisément que <m>A^2 = \iota(I)\oplus Q</m>.
                     </p>
                     <p>
-                        En effet, si <m>x\in \iota(I)\cap Q</m>, il existe <m>i\in I</m> tel que <m>x=\iota(i)</m> et alors en appliquant <m>s</m> on trouve <m>i=s(\iota(i))=0</m>, et donc <m>x=0</m>. De plus, pour tout <m>x\in A^2</m>, on a <m>x-\iota(s(x))\in Q</m> et donc <m>x=\iota(s(x))+(x-\iota(s(x)))\in \iota(I)+Q</m>. On a donc bien la décomposition directe <m>A^2 = \iota(I)\oplus Q</m>. Le module <m>\iota(I)</m> est donc projectif d'après le <xref ref="note-projectif-1"/>. Comme <m>I\cong \iota(I)</m> via la restriction de <m>\iota</m> à <m>I</m>, on en déduit que <m>I</m> est projectif.
+                        En effet, si <m>x\in \iota(I)\cap Q</m>, il existe <m>i\in I</m> tel que <m>x=\iota(i)</m> et alors en appliquant <m>s</m> on trouve <m>i=s(\iota(i))=0</m>, et donc <m>x=0</m>. De plus, pour tout <m>x\in A^2</m>, on a <m>x-\iota(s(x))\in Q</m> et donc <m>x=\iota(s(x))+(x-\iota(s(x)))\in \iota(I)+Q</m>. On a donc bien la décomposition directe <m>A^2 = \iota(I)\oplus Q</m>. Le module <m>\iota(I)</m> est donc projectif d'après le <xref ref="note-projectif-3"/>. Comme <m>I\cong \iota(I)</m> via la restriction de <m>\iota</m> à <m>I</m>, on en déduit que <m>I</m> est projectif.
                     </p>
                 </li>
             </ol>
